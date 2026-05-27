@@ -130,14 +130,15 @@ public final class FfmpegLibrary {
       case "audio/x-tta" -> "tta";
       case "audio/x-nellymoser" -> "nellymoser";
 
-      // Video (20 decoders)
+      // Video (21 decoders)
       case MimeTypes.VIDEO_H264 -> "h264";
       case MimeTypes.VIDEO_H265 -> "hevc";
       case MimeTypes.VIDEO_MPEG -> "mpeg1video";
       case MimeTypes.VIDEO_MPEG2 -> "mpeg2video";
-      case MimeTypes.VIDEO_VP8 -> "libvpx_vp8";
-      case MimeTypes.VIDEO_VP9 -> "libvpx_vp9";
+      case MimeTypes.VIDEO_VP8 -> "vp8";
+      case MimeTypes.VIDEO_VP9 -> "vp9";
       case MimeTypes.VIDEO_AV1 -> "libdav1d";
+      case "video/avs3" -> "libuavs3d";
       // Non-standard video (9 decoders)
       case "video/x-ms-wmv" -> "wmv3";
       case MimeTypes.VIDEO_VC1 -> "vc1";
